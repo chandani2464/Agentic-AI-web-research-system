@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.example.com/research-paper-1",
+    "title": "Research Paper 1",
+    "summary": "This is a summary of research paper 1.",
+    "key_topics": [
+      "Topic 1",
+      "Topic 2",
+      "Topic 3"
+    ]
+  },
+  {
+    "url": "https://www.example.com/research-paper-2",
+    "title": "Research Paper 2",
+    "summary": "This is a summary of research paper 2.",
+    "key_topics": [
+      "Topic 2",
+      "Topic 3",
+      "Topic 4"
+    ]
+  },
+  {
+    "url": "https://www.example.com/research-paper-3",
+    "title": "Research Paper 3",
+    "summary": "This is a summary of research paper 3.",
+    "key_topics": [
+      "Topic 1",
+      "Topic 3",
+      "Topic 5"
+    ]
+  }
+]
